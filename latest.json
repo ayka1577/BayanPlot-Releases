@@ -1,17 +1,17 @@
 {
-  "version": "1.2.97",
-  "tag": "v1.2.97",
-  "publishedUtc": "2026-12-29T13:21:20Z",
-  "notes": "1.2.97: default export folder chooser, Pressure Test Report template selector in Export Options, refreshed export panels; includes 1.2.96 semantic grouping and bundled report templates.",
+  "version": "1.2.98",
+  "tag": "v1.2.98",
+  "publishedUtc": "2026-12-29T13:31:08Z",
+  "notes": "1.2.98: one-click silent update - download, verify, close, install silently and reopen automatically.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.97/Bayan-Setup-v1.2.97.exe",
-    "sha256": "6480EEC666920E8FCDDA7909A21CE880977D12CF0F29B8F0BF2785CFF49CFC87",
-    "size": 62290217
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.98/Bayan-Setup-v1.2.98.exe",
+    "sha256": "5C80AAE605E63A8C3824B79A10B2065ED041326DA526D4FCAF173488A4A431E4",
+    "size": 62289485
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.97/Bayan-Portable-v1.2.97.zip",
-    "sha256": "1EEC928B9F89DE535C673559CDBEE0F0C3BCE5DBF7248AAF5F985C55E843A60D",
-    "size": 86031466
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.98/Bayan-Portable-v1.2.98.zip",
+    "sha256": "7FD359FE1A36472A69C00C8EBA496FC97A2E3B070F1F9BEA853AAC6E66C577A1",
+    "size": 86031938
   },
-  "signature": "x-9uSPuBB3KqqHvIZx8lldlakqFoIotnVOTRKbmpMH0gNMUGHE3s_eUh9wLODoaS2rCFFmBqeFbempJVEus9zQ"
+  "signature": "kQ3EMOkb3348svRVGOcUYnzVWnL_Fz7Fc3LBBO1x014jhgAxE6JvNOaGv6S74HIYPhhWY_fwlcccaz3AjaJPcA"
 }

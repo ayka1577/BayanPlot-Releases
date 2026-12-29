@@ -9,6 +9,13 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.2.98 - 2026-12-29
+
+- One-click update: after confirmation About -> Updates downloads and verifies the installer, waits for app exit through a hidden helper, installs silently with /CURRENTUSER, and reopens Bayan automatically.
+- Removed the second 'Run installer now?' prompt.
+
+- No changes yet.
+
 ## 1.2.97 - 2026-12-29
 
 - Export options: default export folder chooser + persisted setting; Save dialog starts there.
@@ -73,6 +80,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
