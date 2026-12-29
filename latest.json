@@ -1,17 +1,17 @@
 {
-  "version": "1.3.03",
-  "tag": "v1.3.03",
-  "publishedUtc": "2026-12-29T15:34:32Z",
-  "notes": "1.3.03: removed installer third-party notice checkbox; updater now reliably reads signed manifest from GitHub Releases with fallbacks.",
+  "version": "1.3.04",
+  "tag": "v1.3.04",
+  "publishedUtc": "2026-12-29T15:53:38Z",
+  "notes": "1.3.04: setup no longer shows the separate install-mode popup; automatic per-user installation.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.03/Bayan-Setup-v1.3.03.exe",
-    "sha256": "D93EDBBBBD701EFDBAF9D93377443FE642713CD3F50F788FFAABEA623D931E99",
-    "size": 62290132
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.04/Bayan-Setup-v1.3.04.exe",
+    "sha256": "724D01D992F55057631889CF19187973E5268644527A26763CCCFFAB21F55D0E",
+    "size": 62289257
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.03/Bayan-Portable-v1.3.03.zip",
-    "sha256": "FDD8658B80CAEC4C1673D7E71761535AA2C95AB533335EAF0BFA4CDA18F1994F",
-    "size": 86032535
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.04/Bayan-Portable-v1.3.04.zip",
+    "sha256": "C454067E5124199C32A6E80260FF583C7C79B53565EB1BFD031EE7173CE2450E",
+    "size": 86032595
   },
-  "signature": "ifLAB1KpeRc6U7CiLVh9jwbxxIyfD6dfoBWUqLiQUVPomPxbANMc4gp38RNJ_uc7S_871tDcJnocBWY1nyN00Q"
+  "signature": "gTixZFdvQ0vwEzBI8WPYJEog-hxcUIkU5IdraamsXHgWW8tatDWUmkO_ChQuylTMENCUIx1Cvw02a3o7EZPs-A"
 }
