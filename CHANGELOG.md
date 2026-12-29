@@ -9,6 +9,12 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.3.05 - 2026-12-29
+
+- Added Options setting 'Check for app updates on startup' (default on; silent check, always asks before installing). Startup checks never nag on network failure.
+
+- No changes yet.
+
 ## 1.3.04 - 2026-12-29
 
 - Setup no longer shows the separate 'Select install mode' popup; default is automatic per-user install. Command-line privilege overrides remain supported.
@@ -123,6 +129,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
