@@ -9,6 +9,13 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.3.03 - 2026-12-29
+
+- Installer: removed the post-install 'View THIRD-PARTY-NOTICES.md' checkbox (isreadme flag removed; notice file is still installed).
+- Updater: prefers GitHub Releases latest/download/latest.json with raw/ GitHub API fallbacks and clearer network errors. Publish script now attaches signed latest.json to each release asset.
+
+- No changes yet.
+
 ## 1.3.02 - 2026-12-29
 
 - Fixed right-side Y-axis title/number overlays after the forced export resize by re-rendering group headers at the new 1200x675 layout.
@@ -110,6 +117,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
