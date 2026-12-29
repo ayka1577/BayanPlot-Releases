@@ -1,17 +1,17 @@
 {
-  "version": "1.2.99",
-  "tag": "v1.2.99",
-  "publishedUtc": "2026-12-29T13:48:39Z",
-  "notes": "1.2.99: fixed zoomed Y auto range including boundary neighbour samples for single/grouped axes; Options toggle to keep Y-Axis min/max fixed while zooming.",
+  "version": "1.3.00",
+  "tag": "v1.3.00",
+  "publishedUtc": "2026-12-29T14:07:35Z",
+  "notes": "1.3.00: fixed report export chart sizing for Job Chart Report and Pressure Test Report - stable 16:9 capture independent of window/Details panel, and image now fills the template graph box.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.99/Bayan-Setup-v1.2.99.exe",
-    "sha256": "60EDBB071C65F265BCC6F3FBAF11638971157336D878B669BEF011BDCCD7ED98",
-    "size": 62288878
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.00/Bayan-Setup-v1.3.00.exe",
+    "sha256": "A10AF9D6FF1064DAF37AFBA394AA67E9019138F986BF17A8760B7E2238E1618B",
+    "size": 62294146
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.99/Bayan-Portable-v1.2.99.zip",
-    "sha256": "37500F99E086D4ABDD9B5B67A9F2EA1B3E115FE925386FD0AD65DD6BCF7E8847",
-    "size": 86032037
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.00/Bayan-Portable-v1.3.00.zip",
+    "sha256": "8A5CDF0C05C6D37E11DCECAC9FA63A4D0F36834CB7730BAAD575EA1D65E84BA9",
+    "size": 86032108
   },
-  "signature": "csLlPm857VFVBhtMC2wZ1T2i-Z4ED-AMWAM8WDb3vEIRBNK7fxudMfDXLvewoxMruj7f_drSan16ZRyh09PDeQ"
+  "signature": "qvjBe-BtBgruoCEE7xGGUmnhkt3Kw9rNKiRaf5lzf7nrSHkhVXbsv-liNgt0SAsZ8DLMF6zsTggCxFLfpAJlsg"
 }

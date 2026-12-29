@@ -2,12 +2,18 @@
 
 All notable changes to Bayan Plot are documented here, newest first.
 
-Versioning: releases use committed `version.txt` (`1.2.EX`); older releases used `1.02.0082`.
+Versioning: releases use committed `version.txt` in x.x.xx form (`1.3.00`); older releases used `1.2.99` and `1.02.0082`.
 Every published release gets an immutable git tag.
 
 ## Unreleased
 
 - No changes yet.
+
+## 1.3.00 - 2026-12-29
+
+- Report export image sizing fixed for both Job Chart Report and Pressure Test Report.
+- Chart capture now uses a fixed 16:9 1200x675 DIP canvas independent of app window, monitor size or Details panel state.
+- Template image is allowed to scale up to fill the template graph box (removed the small-image cap).
 
 ## 1.2.99 - 2026-12-29
 
@@ -90,6 +96,8 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
 
 
 
