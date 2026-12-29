@@ -8,7 +8,7 @@ Bayan Plot is a professional Windows data visualization and reporting workspace 
 
 | Version | Setup (recommended) | Portable |
 |---|---|---|
-| 1.3.02 | [Bayan-Setup-v1.3.02.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.02/Bayan-Setup-v1.3.02.exe) | [Bayan-Portable-v1.3.02.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.02/Bayan-Portable-v1.3.02.zip) |
+| 1.3.03 | [Bayan-Setup-v1.3.03.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.03/Bayan-Setup-v1.3.03.exe) | [Bayan-Portable-v1.3.03.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.03/Bayan-Portable-v1.3.03.zip) |
 
 - Windows 10 build 14393 or newer, x64.
 - Portable: run `Bayan.exe`; no installer needed.
@@ -53,4 +53,5 @@ Open **About → Updates**. If a newer release exists, Bayan downloads the insta
 - Settings/licence are stored per Windows user under `%APPDATA%\Bayan` and `%LOCALAPPDATA%\Bayan`.
 - Never post `.bayanlic` files, Hardware IDs or customer/plant data in Issues or Discussions. Use WhatsApp/email for activation.
 - This repository contains release downloads and guides only; source code is not published here.
+
 
