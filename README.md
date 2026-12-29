@@ -2,17 +2,16 @@
 
 Public downloads for Bayan Plot. No source code is hosted here.
 
-## Download
+## Current release: 1.2.92
 
-| Version | Setup | Portable |
-|---|---|---|
-| 1.2.91 | [Bayan-Setup-v1.2.91.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.91/Bayan-Setup-v1.2.91.exe) | [Bayan-Portable-v1.2.91.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.91/Bayan-Portable-v1.2.91.zip) |
-
+- [Bayan-Setup-v1.2.92.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Setup-v1.2.92.exe)
+- [Bayan-Portable-v1.2.92.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Portable-v1.2.92.zip)
 - [Changelog](CHANGELOG.md)
-- [latest.json](latest.json) — signed update manifest used by About → Updates
-- Windows 10 build 14393 or newer, x64.
+- [latest.json](latest.json) — ECDSA-signed update manifest used by About → Updates
+
+Requires Windows 10 build 14393 or newer, x64.
 
 ## Notes
-- Release 1.02.0082 predates the in-app updater; users on that version must install 1.2.91 or newer manually once.
+- Release 1.02.0082 predates the in-app updater; users on that version must install a newer release manually once. 1.2.91 introduced the updater; 1.2.92 is current.
 - Setup and portable builds are not Windows code-signed yet, so SmartScreen may warn on first run.
 - Never post licence files, hardware IDs or customer data in Issues/Discussions.
