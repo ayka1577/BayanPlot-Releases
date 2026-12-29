@@ -9,6 +9,14 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 
 - No changes yet.
 
+## 1.2.94 - 2026-12-29
+
+- Export page: option to name the export file as Job name + yyyy-MM-dd_HH-mm.
+- Export page: 'Use imported file date instead' option fills the Client Job date from the imported filename date prefix or file modified date and locks manual date input.
+- Export prefs remember both options.
+
+- No changes yet.
+
 ## 1.2.93 - 2026-12-29
 
 - Select Variables: Active/flat state badge moved beside the variable name so it no longer overlaps the alias input.
@@ -43,5 +51,6 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 

@@ -1,17 +1,17 @@
 {
-  "version": "1.2.93",
-  "tag": "v1.2.93",
-  "publishedUtc": "2026-12-29T10:07:58Z",
-  "notes": "1.2.93: Select Variables Active badge moved beside name (no alias overlap), selected variables auto-show next free Yn, Release Obfuscar WPF binding namespace fix.",
+  "version": "1.2.94",
+  "tag": "v1.2.94",
+  "publishedUtc": "2026-12-29T10:23:19Z",
+  "notes": "1.2.94: Export file-name option from Job name + date/time; option to use imported file date for Client Job date.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.93/Bayan-Setup-v1.2.93.exe",
-    "sha256": "B34160F3403DDBFF89852F1444F5116B96B8A0F4FAFA9700148AD3C9084D59C6",
-    "size": 62261675
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.94/Bayan-Setup-v1.2.94.exe",
+    "sha256": "64D1D43F9F6D5B86CF463F5AD7B0A10D9B47CE2D29A2EF279A1820668C66D47A",
+    "size": 62260900
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.93/Bayan-Portable-v1.2.93.zip",
-    "sha256": "988573897F1CEA21B21E86A0D778267F05B23117899A523D944B54DC6FBE1518",
-    "size": 85970872
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.94/Bayan-Portable-v1.2.94.zip",
+    "sha256": "0D0FB8EFA86B2EAE3365AAE61D2A3848F100828FB3F8D795B4A12C9E4D80CEDF",
+    "size": 85971445
   },
-  "signature": "Od-yEF3Q24GCUuh2QuOWge9VkSMYaNNekVC4Ap_tfyO-IcZN3a8m0G1l3uQk_3EjnonNaxl5emnHNfYamCGeYw"
+  "signature": "W0Cnl1BMfTBJYX8obWtjA_FQEnOTorYDybppkEUsiEXt_-LQjWPAjWHxH-HmddNL112c7vSI4ehk6obAHIpHVw"
 }
