@@ -2,20 +2,27 @@
 
 All notable changes to Bayan Plot are documented here, newest first.
 
-Versioning: current releases use `1.2.<git commit count>` (natural numbers, no zero-padding).
-Earlier releases used `1.02.<zero-padded commit count>`. Every published release gets an immutable git tag.
+Versioning: releases use committed `version.txt` (`1.2.EX`); older releases used `1.02.0082`.
+Every published release gets an immutable git tag.
 
 ## Unreleased
 
 - No changes yet.
 
+## 1.2.95 - 2026-12-29
+
+- Y-Axis cleanup: unchecked rows always show Auto (Separate); in non-sticky mode every selected row gets its own unique Yn (no shared Y1 leftovers).
+- Unchecking a row resets its Y-Axis to Auto; checking assigns the next free Yn. Sticky Auto Group (Name/Range) still controls grouping.
+- Export job types renamed to Pressure Test Report and Job Chart Report.
+- Job Chart Report uses supplied `Job_Chart_Report.docx` template and new inputs: Job name, Client, Date, Well No., Rig mapped to CustomField_1..5.
+- Export section/settings labels updated; old saved client template paths migrate to the new Job Chart Report template.
+- Added docs/RELEASE-CADENCE.md and documented batched release practice.
+
 ## 1.2.94 - 2026-12-29
 
 - Export page: option to name the export file as Job name + yyyy-MM-dd_HH-mm.
-- Export page: 'Use imported file date instead' option fills the Client Job date from the imported filename date prefix or file modified date and locks manual date input.
+- Export page: 'Use imported file date instead' fills Client Job date from imported filename date prefix or file modified date and locks manual date input.
 - Export prefs remember both options.
-
-- No changes yet.
 
 ## 1.2.93 - 2026-12-29
 
@@ -23,8 +30,6 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 - Selecting a variable with Auto (Separate) assigns the next free Yn (Y1, Y2...) once; explicit choices are preserved.
 - Fixed Release-only WPF binding issues: Obfuscar SkipType names updated from obsolete OfflineReportApp namespace to BayanPlotApp and all windows covered.
 - Version source is committed version.txt; release built via tools/publish-release.ps1.
-
-- No changes yet.
 
 ## 1.2.92 - 2026-12-29
 
@@ -51,6 +56,3 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
-
-
-

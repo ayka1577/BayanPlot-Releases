@@ -1,17 +1,17 @@
 {
-  "version": "1.2.94",
-  "tag": "v1.2.94",
-  "publishedUtc": "2026-12-29T10:23:19Z",
-  "notes": "1.2.94: Export file-name option from Job name + date/time; option to use imported file date for Client Job date.",
+  "version": "1.2.95",
+  "tag": "v1.2.95",
+  "publishedUtc": "2026-12-29T12:07:32Z",
+  "notes": "1.2.95: Y-Axis display cleanup (unchecked Auto, selected unique Yn), Job Chart Report with new template inputs Well No./Rig and renamed report types, batched release.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.94/Bayan-Setup-v1.2.94.exe",
-    "sha256": "64D1D43F9F6D5B86CF463F5AD7B0A10D9B47CE2D29A2EF279A1820668C66D47A",
-    "size": 62260900
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.95/Bayan-Setup-v1.2.95.exe",
+    "sha256": "394B8C63BE92A53663D13D9040492F68FCC2F4D7AA87EEC68E4FB4C020BB6652",
+    "size": 62259944
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.94/Bayan-Portable-v1.2.94.zip",
-    "sha256": "0D0FB8EFA86B2EAE3365AAE61D2A3848F100828FB3F8D795B4A12C9E4D80CEDF",
-    "size": 85971445
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.95/Bayan-Portable-v1.2.95.zip",
+    "sha256": "5819E017558546C49299427A0391922F3E812F1571CADBA6CFC08011D5884DED",
+    "size": 85972452
   },
-  "signature": "W0Cnl1BMfTBJYX8obWtjA_FQEnOTorYDybppkEUsiEXt_-LQjWPAjWHxH-HmddNL112c7vSI4ehk6obAHIpHVw"
+  "signature": "KJ_zH7kji2GvE3spwHLAxVKl1UZVcHuReVScC4WnZ25cg5u42EEMyg78W_79qr5L-345_1WN_a-BbcS6FxFJUw"
 }
