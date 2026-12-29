@@ -7,7 +7,17 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 
 ## Unreleased
 
-- No changes yet. Planned: tag-triggered release automation, CI cleanup, end-to-end updater UI test.
+- No changes yet.
+
+## 1.2.92 - 2026-12-29
+
+- Version is now driven by committed version.txt (one bump per release), avoiding commit-count off-by-one rebuilds.
+- CI Number-to-text guard green: internal-only numeric formatting sites documented with audit:ok exemptions.
+- Added safe publish-release.ps1 script (build, tag, upload assets, sign and update manifest).
+- Update signing key offline encrypted backup created.
+- Public README and CHANGELOG published; legacy 1.02.0082 release marked no-updater.
+- Real network updater check plus installer download verified against signed manifest SHA-256 and size.
+- Added updater signature/SHA mismatch tests.
 
 ## 1.2.91 - 2026-12-29
 
@@ -24,3 +34,4 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+

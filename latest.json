@@ -1,17 +1,17 @@
 {
-  "version": "1.2.91",
-  "tag": "v1.2.91",
-  "publishedUtc": "2026-12-29T08:15:00Z",
-  "notes": "Updater-enabled release: About -> Updates checks the signed release manifest, downloads the installer and verifies SHA-256 before opening it. Natural 1.2.91 version numbering.",
+  "version": "1.2.92",
+  "tag": "v1.2.92",
+  "publishedUtc": "2026-12-29T09:02:43Z",
+  "notes": "1.2.92: version.txt release numbering, CI and Number-to-text guard green, safe release publishing script, update signing key backup, public changelog/README, updater verification.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.91/Bayan-Setup-v1.2.91.exe",
-    "sha256": "7C97B1672397F11C18480142B359528498CEAE35E86316E30B5411515A4A7622",
-    "size": 62249502
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Setup-v1.2.92.exe",
+    "sha256": "179E244BE1D3C503B69671A34BB90D6B07E54EEB4BA9840BB1F3E39BDD564052",
+    "size": 62257120
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.91/Bayan-Portable-v1.2.91.zip",
-    "sha256": "EC1BDA2764C68B267D4F112E7569403C27DFF47BF6258485052005AD031A7C87",
-    "size": 85970574
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Portable-v1.2.92.zip",
+    "sha256": "189BAF49411522A83384CFEBFA1E663EB661F32A4590BAC9A5C112442FF57A40",
+    "size": 85970632
   },
-  "signature": "AThoGCIVteiG2VRMAEv__f3244SesNhCoDwGH-ZVZe_HUwakmL-DOdfR8hLviTyfq8S9jRIkMfl_zBG6mn3gUg"
+  "signature": "zBjaiXQ9lVc_T_yzd5RWtqZupVPwdecD8LtfvqEJvqL892oKh7xvExHcYBA8KSSOPMO62XmcOiMRqKyzgt7icA"
 }
