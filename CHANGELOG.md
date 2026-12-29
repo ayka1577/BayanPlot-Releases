@@ -9,6 +9,15 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.2.96 - 2026-12-29
+
+- Setup now bundles both report templates and selects them automatically: 	emplates/Job Chart Report.docx and 	emplates/Pressure Test Report.docx. Old saved default template paths migrate to the bundled files.
+- Auto Group by Name now uses physical-quantity categories (pressure, total, flow, speed, depth, temperature, etc.) with unit fallback instead of arbitrary channel prefixes.
+
+- Auto Group by Name now classifies selected variables by physical quantity keywords/unit (pressure, total, flow, speed, depth, temperature, volume, etc.) instead of arbitrary first-token prefixes; falls back to first token only when no category matches.
+
+- No changes yet.
+
 ## 1.2.95 - 2026-12-29
 
 - Y-Axis cleanup: unchecked rows always show Auto (Separate); in non-sticky mode every selected row gets its own unique Yn (no shared Y1 leftovers).
@@ -56,3 +65,5 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
