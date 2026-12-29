@@ -24,7 +24,7 @@ Activation is currently **free**. The licence is an offline `.bayanlic` file gen
 1. Open **Bayan → About** (the **i** button at the top-right).
 2. Copy the **12-character Hardware ID** shown there.
 3. Send the Hardware ID to us:
-   - **WhatsApp:** [0500612415](https://wa.me/213500612415) (international: +213 500 612 415)
+   - **WhatsApp:** [0500612415](https://wa.me/966500612415) (international: +966 500 612 415)
    - **Email:** [abderrahmane.khez@gmail.com](mailto:abderrahmane.khez@gmail.com)
 4. We generate a signed `.bayanlic` file for that Hardware ID and send it back to you.
 5. In Bayan: **About → Change Licence Key** → choose the `.bayanlic` file.
