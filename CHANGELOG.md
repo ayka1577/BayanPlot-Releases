@@ -9,6 +9,14 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.2.97 - 2026-12-29
+
+- Export options: default export folder chooser + persisted setting; Save dialog starts there.
+- Pressure Test Report template can now be changed directly inside Export Options and is persisted.
+- Export panel headings/design refreshed (Pressure Test Report Details / Job Chart Report Details / Output Options).
+
+- No changes yet.
+
 ## 1.2.96 - 2026-12-29
 
 - Setup now bundles both report templates and selects them automatically: 	emplates/Job Chart Report.docx and 	emplates/Pressure Test Report.docx. Old saved default template paths migrate to the bundled files.
@@ -65,5 +73,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
 
 

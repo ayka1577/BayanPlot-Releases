@@ -1,17 +1,17 @@
 {
-  "version": "1.2.96",
-  "tag": "v1.2.96",
-  "publishedUtc": "2026-12-29T12:55:17Z",
-  "notes": "1.2.96: bundled Job Chart Report and Pressure Test Report templates selected automatically; semantic Auto Group by Name categories (pressure/total/flow/speed/depth/temperature etc.).",
+  "version": "1.2.97",
+  "tag": "v1.2.97",
+  "publishedUtc": "2026-12-29T13:21:20Z",
+  "notes": "1.2.97: default export folder chooser, Pressure Test Report template selector in Export Options, refreshed export panels; includes 1.2.96 semantic grouping and bundled report templates.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.96/Bayan-Setup-v1.2.96.exe",
-    "sha256": "0D18B76D24A416EE00EE7F99AE546AE14C47E7E38D82E08D69B7E0B84D1044E9",
-    "size": 62297584
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.97/Bayan-Setup-v1.2.97.exe",
+    "sha256": "6480EEC666920E8FCDDA7909A21CE880977D12CF0F29B8F0BF2785CFF49CFC87",
+    "size": 62290217
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.96/Bayan-Portable-v1.2.96.zip",
-    "sha256": "3481CE591D153698D11F9F8A6B82E0031A1D5A1F4C500A57ACAB80957C828ACD",
-    "size": 86030930
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.97/Bayan-Portable-v1.2.97.zip",
+    "sha256": "1EEC928B9F89DE535C673559CDBEE0F0C3BCE5DBF7248AAF5F985C55E843A60D",
+    "size": 86031466
   },
-  "signature": "Wr6X7kunJhg3FNM1JWwfaalhLj8dJCtQLdOxxdoJ0wJxkHK16id8pD4K1jQMznrp-M4oKK4tgTk2yQTOCney0g"
+  "signature": "x-9uSPuBB3KqqHvIZx8lldlakqFoIotnVOTRKbmpMH0gNMUGHE3s_eUh9wLODoaS2rCFFmBqeFbempJVEus9zQ"
 }
