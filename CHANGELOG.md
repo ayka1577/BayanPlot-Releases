@@ -9,6 +9,15 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 
 - No changes yet.
 
+## 1.2.93 - 2026-12-29
+
+- Select Variables: Active/flat state badge moved beside the variable name so it no longer overlaps the alias input.
+- Selecting a variable with Auto (Separate) assigns the next free Yn (Y1, Y2...) once; explicit choices are preserved.
+- Fixed Release-only WPF binding issues: Obfuscar SkipType names updated from obsolete OfflineReportApp namespace to BayanPlotApp and all windows covered.
+- Version source is committed version.txt; release built via tools/publish-release.ps1.
+
+- No changes yet.
+
 ## 1.2.92 - 2026-12-29
 
 - Version is now driven by committed version.txt (one bump per release), avoiding commit-count off-by-one rebuilds.
@@ -34,4 +43,5 @@ Earlier releases used `1.02.<zero-padded commit count>`. Every published release
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 

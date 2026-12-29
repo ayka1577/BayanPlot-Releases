@@ -1,17 +1,17 @@
 {
-  "version": "1.2.92",
-  "tag": "v1.2.92",
-  "publishedUtc": "2026-12-29T09:02:43Z",
-  "notes": "1.2.92: version.txt release numbering, CI and Number-to-text guard green, safe release publishing script, update signing key backup, public changelog/README, updater verification.",
+  "version": "1.2.93",
+  "tag": "v1.2.93",
+  "publishedUtc": "2026-12-29T10:07:58Z",
+  "notes": "1.2.93: Select Variables Active badge moved beside name (no alias overlap), selected variables auto-show next free Yn, Release Obfuscar WPF binding namespace fix.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Setup-v1.2.92.exe",
-    "sha256": "179E244BE1D3C503B69671A34BB90D6B07E54EEB4BA9840BB1F3E39BDD564052",
-    "size": 62257120
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.93/Bayan-Setup-v1.2.93.exe",
+    "sha256": "B34160F3403DDBFF89852F1444F5116B96B8A0F4FAFA9700148AD3C9084D59C6",
+    "size": 62261675
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.92/Bayan-Portable-v1.2.92.zip",
-    "sha256": "189BAF49411522A83384CFEBFA1E663EB661F32A4590BAC9A5C112442FF57A40",
-    "size": 85970632
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.93/Bayan-Portable-v1.2.93.zip",
+    "sha256": "988573897F1CEA21B21E86A0D778267F05B23117899A523D944B54DC6FBE1518",
+    "size": 85970872
   },
-  "signature": "zBjaiXQ9lVc_T_yzd5RWtqZupVPwdecD8LtfvqEJvqL892oKh7xvExHcYBA8KSSOPMO62XmcOiMRqKyzgt7icA"
+  "signature": "Od-yEF3Q24GCUuh2QuOWge9VkSMYaNNekVC4Ap_tfyO-IcZN3a8m0G1l3uQk_3EjnonNaxl5emnHNfYamCGeYw"
 }
