@@ -1,0 +1,16 @@
+{
+  "version": "1.02.0082",
+  "tag": "v1.02.0082",
+  "publishedUtc": "2026-12-29T00:00:00Z",
+  "notes": "Bayan Plot 1.02.0082",
+  "setup": {
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.02.0082/Bayan-Setup-v1.02.0082.exe",
+    "sha256": "4768B1053B83E225D42A8E174C8F48EB43869FB8F096D8265A256C7645E0FE09",
+    "size": 62245077
+  },
+  "portable": {
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.02.0082/Bayan-Portable-v1.02.0082.zip",
+    "sha256": "D715CD37FFD0FCA3A05DD23C2D24FA4B91C7CBEECE312265335F47DC83D20C15",
+    "size": 85966088
+  }
+}
