@@ -1,17 +1,17 @@
 {
-  "version": "1.2.98",
-  "tag": "v1.2.98",
-  "publishedUtc": "2026-12-29T13:31:08Z",
-  "notes": "1.2.98: one-click silent update - download, verify, close, install silently and reopen automatically.",
+  "version": "1.2.99",
+  "tag": "v1.2.99",
+  "publishedUtc": "2026-12-29T13:48:39Z",
+  "notes": "1.2.99: fixed zoomed Y auto range including boundary neighbour samples for single/grouped axes; Options toggle to keep Y-Axis min/max fixed while zooming.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.98/Bayan-Setup-v1.2.98.exe",
-    "sha256": "5C80AAE605E63A8C3824B79A10B2065ED041326DA526D4FCAF173488A4A431E4",
-    "size": 62289485
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.99/Bayan-Setup-v1.2.99.exe",
+    "sha256": "60EDBB071C65F265BCC6F3FBAF11638971157336D878B669BEF011BDCCD7ED98",
+    "size": 62288878
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.98/Bayan-Portable-v1.2.98.zip",
-    "sha256": "7FD359FE1A36472A69C00C8EBA496FC97A2E3B070F1F9BEA853AAC6E66C577A1",
-    "size": 86031938
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.2.99/Bayan-Portable-v1.2.99.zip",
+    "sha256": "37500F99E086D4ABDD9B5B67A9F2EA1B3E115FE925386FD0AD65DD6BCF7E8847",
+    "size": 86032037
   },
-  "signature": "kQ3EMOkb3348svRVGOcUYnzVWnL_Fz7Fc3LBBO1x014jhgAxE6JvNOaGv6S74HIYPhhWY_fwlcccaz3AjaJPcA"
+  "signature": "csLlPm857VFVBhtMC2wZ1T2i-Z4ED-AMWAM8WDb3vEIRBNK7fxudMfDXLvewoxMruj7f_drSan16ZRyh09PDeQ"
 }

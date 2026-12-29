@@ -9,6 +9,16 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.2.99 - 2026-12-29
+
+- Y-Axis zoom fix: auto range includes nearest boundary samples for single and grouped axes, preventing tiny Y ranges when zoomed between samples.
+- Options: 'Keep Y-Axis min/max fixed while zooming' toggle; Off = auto Y adapts to the visible X window.
+
+- Y-Axis zoom fix: auto range now includes nearest boundary samples for single and grouped axes, preventing tiny 0..0.05 Y ranges when zoomed between samples.
+- Options: 'Keep Y-Axis min/max fixed while zooming' toggle added; Off = auto Y adapts to visible X window.
+
+- No changes yet.
+
 ## 1.2.98 - 2026-12-29
 
 - One-click update: after confirmation About -> Updates downloads and verifies the installer, waits for app exit through a hidden helper, installs silently with /CURRENTUSER, and reopens Bayan automatically.
@@ -80,6 +90,8 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
 
 
 
