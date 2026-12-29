@@ -1,17 +1,17 @@
 {
-  "version": "1.3.01",
-  "tag": "v1.3.01",
-  "publishedUtc": "2026-12-29T14:42:36Z",
-  "notes": "1.3.01: report export now forces real 1200x675 layout independent of window/Details panel and fills the graph box exactly (no white sides/bands) for Job Chart Report and Pressure Test Report.",
+  "version": "1.3.02",
+  "tag": "v1.3.02",
+  "publishedUtc": "2026-12-29T15:06:58Z",
+  "notes": "1.3.02: re-render right-side Y-axis titles/numbers at the correct layout after report capture resize.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.01/Bayan-Setup-v1.3.01.exe",
-    "sha256": "3A3884B98E0F94ADE8F03AA36F87E104E3813FEF45F7066076CEED6C1C95AC48",
-    "size": 62293631
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.02/Bayan-Setup-v1.3.02.exe",
+    "sha256": "8A5B9B273CD3491A7B0F0041AE571EEB90DF6229BCAD56CAEED95F71CF4D5F2F",
+    "size": 62293823
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.01/Bayan-Portable-v1.3.01.zip",
-    "sha256": "E3D41AFDEB86342D5950DFDE48AD787D4596FEE52A3766A07B07F3733B9C815B",
-    "size": 86032114
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.02/Bayan-Portable-v1.3.02.zip",
+    "sha256": "DBB7E155A7C4D289BBE1BD665C6719492F0B93AAEC21A15F3E08AEF0F1C4233F",
+    "size": 86032167
   },
-  "signature": "XY_ofNbr8xTs8kd358nmlSxUpSxBGtOfTg8Bru-vQo_I9_WhnaBKhJjVdTyyCd3pgyHxUVFpbichCkqNyvQ74g"
+  "signature": "h3QHKcrEUDBmqrKHFn7P2outRDNC7KTbVXHrlIYEd0QixgHEPCzRaKoopG3Y2y3B0k-0oDzT8M4WZjg-ujVvOw"
 }

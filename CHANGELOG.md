@@ -9,6 +9,13 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.3.02 - 2026-12-29
+
+- Fixed right-side Y-axis title/number overlays after the forced export resize by re-rendering group headers at the new 1200x675 layout.
+- Public release repo: professional README, free activation guide, contact details and promo images added.
+
+- No changes yet.
+
 ## 1.3.01 - 2026-12-29
 
 - Report export layout fixed: capture forces real 1200x675 layout even when the window/Details column is narrower (no stale narrow chart + blank right padding).
@@ -103,6 +110,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
