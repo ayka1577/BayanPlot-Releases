@@ -1,17 +1,17 @@
 {
-  "version": "1.3.08",
-  "tag": "v1.3.08",
-  "publishedUtc": "2026-12-30T13:22:33Z",
-  "notes": "1.3.08: Options redesigned into 3 vertical tabs (Chart / Recording & Reports / Devices & Connection) with connection, retry, link-loss, template and folder improvements.",
+  "version": "1.3.09",
+  "tag": "v1.3.09",
+  "publishedUtc": "2026-12-30T13:48:19Z",
+  "notes": "1.3.09: Options tabs are now actually vertical on the left with content on the right.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.08/Bayan-Setup-v1.3.08.exe",
-    "sha256": "1B2D15A8AF3F69EE05D112ADF6C36EAE0E88BAD5044DCA6C0E981B7BBA4AABBE",
-    "size": 62299045
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Setup-v1.3.09.exe",
+    "sha256": "BCC45C14ECE1F6D0BB9A1026578FAA7634E28F3AC0921D2122582FDE68AB6857",
+    "size": 62301503
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.08/Bayan-Portable-v1.3.08.zip",
-    "sha256": "D8C1ADACD1793A0D809B70266DC03403867B36120A3E28E413C7A7270609F031",
-    "size": 86036876
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Portable-v1.3.09.zip",
+    "sha256": "44BDF18C42725442ADC565647A31F2F8F90D246C0B8297E8C07963FCEA548A98",
+    "size": 86037462
   },
-  "signature": "1cO6tAZpcxS4ifrbB0z-QO820Z5Z8SliYGQHa1lMrVu_sfqGe_2UKnbTIvD1ar-m3kmh6ztgp9Knc57UjGRGLA"
+  "signature": "KuJP0fxO91dr6XOgOuDQmSvFO2FcKU0-62CiatTjMZoUxtsH0w_3QJVlKPtHN2HQvCTy3ec59K2MFYLS1djIgg"
 }

@@ -9,6 +9,12 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.3.09 - 2026-12-30
+
+- Options: actually vertical left tabs - added a dedicated TabControl template placing the tab strip in a left column and content on the right.
+
+- No changes yet.
+
 ## 1.3.08 - 2026-12-30
 
 - Options window redesigned into 3 vertical tabs: Chart | Recording & Reports | Devices & Connection.
@@ -167,6 +173,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
