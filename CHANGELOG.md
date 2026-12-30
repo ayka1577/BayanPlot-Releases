@@ -2,6 +2,15 @@
 
 - No changes yet.
 
+## 1.3.21 - 2026-12-30
+
+- Supabase BayanLive backend connected: anonymous install identity, heartbeat connected units, target polling, 1-second telemetry publisher.
+- Developer-only Connected units window (local developer marker only) with live values readout and target selection.
+- Developer RPC migration for private secret access; no service credentials in public build.
+- Backend schema + RPC migration committed under docs/supabase.
+
+- No changes yet.
+
 ## 1.3.20 - 2026-12-30
 
 - Options UX pass: dirty indicator/Save gating, Restore this tab, Units checkbox in Units tab, card styling, dark-theme sidebar resources.
@@ -190,6 +199,7 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
