@@ -4,17 +4,17 @@
 
 ![Bayan Plot overview](media/bayan-overview.png)
 
-## Download — current release 1.3.09
+## Download — current release 1.3.11
 
 | Setup (recommended) | Portable |
 |---|---|
-| [Bayan-Setup-v1.3.09.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Setup-v1.3.09.exe) | [Bayan-Portable-v1.3.09.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Portable-v1.3.09.zip) |
+| [Bayan-Setup-v1.3.11.exe](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Setup-v1.3.11.exe) | [Bayan-Portable-v1.3.11.zip](https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Portable-v1.3.11.zip) |
 
 - Windows 10 build 14393+ · x64 · setup is a clean per-user install (no admin, no install-mode popup)
 - [Release notes & previous versions](https://github.com/ayka1577/BayanPlot-Releases/releases) · [Changelog](CHANGELOG.md)
 - Binaries are not Windows code-signed yet; SmartScreen may ask for confirmation.
 
-## What's in 1.3.09
+## What's in 1.3.11
 
 **Plotting**
 - Multi-axis plots, live monitoring + CSV/MDB import, cursor readout, smoothing, gap handling.
@@ -62,5 +62,6 @@ Activation is currently **free**. Licence is an offline signed `.bayanlic` file 
 ## Support
 - **WhatsApp:** 0500612415 · **Email:** abderrahmane.khez@gmail.com
 - Use [Issues](https://github.com/ayka1577/BayanPlot-Releases/issues) for bugs — never include licence files, Hardware IDs or customer data.
+
 
 
