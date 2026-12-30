@@ -1,38 +1,159 @@
 # Changelog
 
-All notable changes are consolidated into the current release. Older per-commit release notes were folded into this summary and their obsolete release entries removed to keep the Releases page clean.
+All notable changes to Bayan Plot are documented here, newest first.
 
-## 1.3.05 - Current release
+Versioning: releases use committed `version.txt` in x.x.xx form (`1.3.00`); older releases used `1.2.99` and `1.02.0082`.
+Every published release gets an immutable git tag.
 
-### Licensing & activation
-- ECDSA P-256 signed `.bayanlic` offline licence files; compact 12-character hardware ID.
-- About → Change Licence Key file picker and drag-and-drop activation.
-- Free activation currently: send Hardware ID privately by WhatsApp/email; receive signed licence file. See [ACTIVATION.md](ACTIVATION.md).
-- Private signing key protected with Windows DPAPI; update-signing key is separate.
+## Unreleased
 
-### Plotting & variables
-- Auto Group by Name uses physical-quantity categories: pressure, total, flow, speed, depth, temperature, volume, weight, current, voltage, frequency, humidity, pH, power, torque — with unit fallback.
-- Unchecked variables stay Auto (Separate); non-sticky selected variables each get a unique Yn. Sticky grouping (Name/Range) respected.
-- Active/Flat state badge moved beside the variable name; alias input no longer overlapped.
-- Y-Axis auto scaling while zooming includes boundary-neighbour samples for single and grouped axes.
-- Options → **Keep Y-Axis min/max fixed while zooming** toggle.
+- No changes yet.
 
-### Reports & export
-- Pressure Test Report and Job Chart Report templates bundled and selected by default.
-- Job Chart Report inputs: Job name, Client, Date, Well No., Rig (CustomField_1..5); template chooser in Export Options.
-- Export filename option: Job name + date/time; option to use imported file date for Client Job date.
-- Default export folder setting + chooser.
-- Report chart capture uses a stable 1200×675 layout independent of window size, monitor or Details panel.
-- Template graph image fills its graph box exactly; right-side Y-axis title/number overlays reposition after resize.
+## 1.4.00 - 2026-12-30
 
-### Updates & distribution
-- About → Updates checks signed `latest.json` from GitHub Releases; verification of manifest signature, size and SHA-256 before install.
-- One-click silent update: closes app, installs with `/CURRENTUSER /VERYSILENT`, reopens automatically.
-- Options: **Check for app updates on startup** (default on; always asks before installing; failures silent).
-- Setup default: per-user install, no separate install-mode popup; notice checkbox removed while third-party notices remain installed.
-- Portable and setup packages with SHA-256 and signed update manifest.
+- Settings dropdown reorganized as app-level settings: Check for updates on startup (moved out of Options), Check for updates now, Release notes / GitHub releases, Licence & Activation shortcut.
+- Options window remains operational: chart, recording, templates and devices.
+- CI fixes: check-test-names runs after tests; clone-guard path fix; diagnostics output; export layout regression tests; resumable publish script.
 
-### Repository & tooling
-- GitHub Actions CI (build, tests, guards); 1,176 tests including export layout regression tests.
-- Dependabot config, release cadence policy, public activation guide and promo images.
-- Version numbering `x.x.xx`; releases are batched by change scope, not per commit.
+- CI fix: check-test-names.ps1 now runs after the test run that creates the TRX (fresh clones previously failed).
+- Added export layout regression tests for Job Chart Report and Pressure Test Report: chart drawing extent must equal the template graph box.
+- publish-release.ps1 is resumable with -Resume, skips no-op commits and clobbers partial release assets safely.
+
+- No changes yet.
+
+## 1.3.05 - 2026-12-29
+
+- Added Options setting 'Check for app updates on startup' (default on; silent check, always asks before installing). Startup checks never nag on network failure.
+
+- No changes yet.
+
+## 1.3.04 - 2026-12-29
+
+- Setup no longer shows the separate 'Select install mode' popup; default is automatic per-user install. Command-line privilege overrides remain supported.
+
+- No changes yet.
+
+## 1.3.03 - 2026-12-29
+
+- Installer: removed the post-install 'View THIRD-PARTY-NOTICES.md' checkbox (isreadme flag removed; notice file is still installed).
+- Updater: prefers GitHub Releases latest/download/latest.json with raw/ GitHub API fallbacks and clearer network errors. Publish script now attaches signed latest.json to each release asset.
+
+- No changes yet.
+
+## 1.3.02 - 2026-12-29
+
+- Fixed right-side Y-axis title/number overlays after the forced export resize by re-rendering group headers at the new 1200x675 layout.
+- Public release repo: professional README, free activation guide, contact details and promo images added.
+
+- No changes yet.
+
+## 1.3.01 - 2026-12-29
+
+- Report export layout fixed: capture forces real 1200x675 layout even when the window/Details column is narrower (no stale narrow chart + blank right padding).
+- Template graph image now fills the template box exactly (no white bands at right or bottom) for Job Chart Report and Pressure Test Report.
+
+- No changes yet.
+
+## 1.3.00 - 2026-12-29
+
+- Report export image sizing fixed for both Job Chart Report and Pressure Test Report.
+- Chart capture now uses a fixed 16:9 1200x675 DIP canvas independent of app window, monitor size or Details panel state.
+- Template image is allowed to scale up to fill the template graph box (removed the small-image cap).
+
+## 1.2.99 - 2026-12-29
+
+- Y-Axis zoom fix: auto range includes nearest boundary samples for single and grouped axes, preventing tiny Y ranges when zoomed between samples.
+- Options: 'Keep Y-Axis min/max fixed while zooming' toggle; Off = auto Y adapts to the visible X window.
+
+- Y-Axis zoom fix: auto range now includes nearest boundary samples for single and grouped axes, preventing tiny 0..0.05 Y ranges when zoomed between samples.
+- Options: 'Keep Y-Axis min/max fixed while zooming' toggle added; Off = auto Y adapts to visible X window.
+
+- No changes yet.
+
+## 1.2.98 - 2026-12-29
+
+- One-click update: after confirmation About -> Updates downloads and verifies the installer, waits for app exit through a hidden helper, installs silently with /CURRENTUSER, and reopens Bayan automatically.
+- Removed the second 'Run installer now?' prompt.
+
+- No changes yet.
+
+## 1.2.97 - 2026-12-29
+
+- Export options: default export folder chooser + persisted setting; Save dialog starts there.
+- Pressure Test Report template can now be changed directly inside Export Options and is persisted.
+- Export panel headings/design refreshed (Pressure Test Report Details / Job Chart Report Details / Output Options).
+
+- No changes yet.
+
+## 1.2.96 - 2026-12-29
+
+- Setup now bundles both report templates and selects them automatically: 	emplates/Job Chart Report.docx and 	emplates/Pressure Test Report.docx. Old saved default template paths migrate to the bundled files.
+- Auto Group by Name now uses physical-quantity categories (pressure, total, flow, speed, depth, temperature, etc.) with unit fallback instead of arbitrary channel prefixes.
+
+- Auto Group by Name now classifies selected variables by physical quantity keywords/unit (pressure, total, flow, speed, depth, temperature, volume, etc.) instead of arbitrary first-token prefixes; falls back to first token only when no category matches.
+
+- No changes yet.
+
+## 1.2.95 - 2026-12-29
+
+- Y-Axis cleanup: unchecked rows always show Auto (Separate); in non-sticky mode every selected row gets its own unique Yn (no shared Y1 leftovers).
+- Unchecking a row resets its Y-Axis to Auto; checking assigns the next free Yn. Sticky Auto Group (Name/Range) still controls grouping.
+- Export job types renamed to Pressure Test Report and Job Chart Report.
+- Job Chart Report uses supplied `Job_Chart_Report.docx` template and new inputs: Job name, Client, Date, Well No., Rig mapped to CustomField_1..5.
+- Export section/settings labels updated; old saved client template paths migrate to the new Job Chart Report template.
+- Added docs/RELEASE-CADENCE.md and documented batched release practice.
+
+## 1.2.94 - 2026-12-29
+
+- Export page: option to name the export file as Job name + yyyy-MM-dd_HH-mm.
+- Export page: 'Use imported file date instead' fills Client Job date from imported filename date prefix or file modified date and locks manual date input.
+- Export prefs remember both options.
+
+## 1.2.93 - 2026-12-29
+
+- Select Variables: Active/flat state badge moved beside the variable name so it no longer overlaps the alias input.
+- Selecting a variable with Auto (Separate) assigns the next free Yn (Y1, Y2...) once; explicit choices are preserved.
+- Fixed Release-only WPF binding issues: Obfuscar SkipType names updated from obsolete OfflineReportApp namespace to BayanPlotApp and all windows covered.
+- Version source is committed version.txt; release built via tools/publish-release.ps1.
+
+## 1.2.92 - 2026-12-29
+
+- Version is now driven by committed version.txt (one bump per release), avoiding commit-count off-by-one rebuilds.
+- CI Number-to-text guard green: internal-only numeric formatting sites documented with audit:ok exemptions.
+- Added safe publish-release.ps1 script (build, tag, upload assets, sign and update manifest).
+- Update signing key offline encrypted backup created.
+- Public README and CHANGELOG published; legacy 1.02.0082 release marked no-updater.
+- Real network updater check plus installer download verified against signed manifest SHA-256 and size.
+- Added updater signature/SHA mismatch tests.
+
+## 1.2.91 - 2026-12-29
+
+- Natural `1.2.<commit-count>` version numbering.
+- About → Updates checks ECDSA-signed `latest.json`, shows release notes, downloads the installer, and verifies SHA-256 before opening it.
+- Updater tests for manifest signature, tampered manifest, and SHA-256 mismatch/deletion.
+- GitHub Actions CI cache, concurrency cancellation, 45-minute timeout, 7-day artifact retention, and minimal permissions.
+- Dependabot config for NuGet and GitHub Actions, changelog, and issue guidance.
+- Separate update-signing key with signed public release manifest; public release-only repo `BayanPlot-Releases`.
+- `v1.2.91` release assets: setup and portable zip with SHA-256 checksums.
+
+## 1.02.0082 - 2026-12-29
+
+- Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
+- Monotonic clock handling and stricter verified licence loading.
+- Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
