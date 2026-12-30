@@ -1,17 +1,17 @@
 {
-  "version": "1.3.09",
-  "tag": "v1.3.09",
-  "publishedUtc": "2026-12-30T13:48:19Z",
-  "notes": "1.3.09: Options tabs are now actually vertical on the left with content on the right.",
+  "version": "1.3.11",
+  "tag": "v1.3.11",
+  "publishedUtc": "2026-12-30T14:36:55Z",
+  "notes": "1.3.11: Options typography enlarged for readability and Arabic/Urdu localization with RTL; includes 1.3.10 header reorganization (Options beside Settings, About & Licence in Settings).",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Setup-v1.3.09.exe",
-    "sha256": "BCC45C14ECE1F6D0BB9A1026578FAA7634E28F3AC0921D2122582FDE68AB6857",
-    "size": 62301503
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Setup-v1.3.11.exe",
+    "sha256": "FBD9FECF2F317B2C46BDCB3987FB1881BFE28AB019130948E6FD1B3DF364974F",
+    "size": 62296034
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.09/Bayan-Portable-v1.3.09.zip",
-    "sha256": "44BDF18C42725442ADC565647A31F2F8F90D246C0B8297E8C07963FCEA548A98",
-    "size": 86037462
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Portable-v1.3.11.zip",
+    "sha256": "A8142170F3634047F6CDF8660C39F90F35FF2A7B574988E1C6E8940615BC198F",
+    "size": 86040242
   },
-  "signature": "KuJP0fxO91dr6XOgOuDQmSvFO2FcKU0-62CiatTjMZoUxtsH0w_3QJVlKPtHN2HQvCTy3ec59K2MFYLS1djIgg"
+  "signature": "NNdyu8tQtXVOxaQXNtIrbcSHMfPFIbfp7L2MIiHcYgCZ-fCmGn0R9YqodnoqF3RT8APIlatNtQJpS8vyjih7pg"
 }

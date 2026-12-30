@@ -1,13 +1,15 @@
-# Changelog
-
-All notable changes to Bayan Plot are documented here, newest first.
-
-Versioning: releases use committed `version.txt` in x.x.xx form (`1.3.00`); older releases used `1.2.99` and `1.02.0082`.
-Every published release gets an immutable git tag.
-
 ## Unreleased
 
 - No changes yet.
+
+## 1.3.10 - 2026-12-30
+
+- Header: Options button moved immediately before Settings; standalone About i button removed; Settings now has About & Licence….
+
+## 1.3.11 - 2026-12-30
+
+- Options window typography upgraded: larger title (26), body/control text 15, captions 13, larger vertical tabs and roomier left navigation.
+- Options window localized in Arabic and Urdu (labels, tab headers, buttons, connection settings), RTL layout for Arabic/Urdu.
 
 ## 1.3.09 - 2026-12-30
 
@@ -173,6 +175,8 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
 
 
 
