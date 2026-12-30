@@ -2,6 +2,21 @@
 
 - No changes yet.
 
+## 1.3.20 - 2026-12-30
+
+- Options UX pass: dirty indicator/Save gating, Restore this tab, Units checkbox in Units tab, card styling, dark-theme sidebar resources.
+- Units groups include Total and Volume with category-specific unit lists (BPM in Flow/Rate); zero-count/unrecognized groups hidden.
+- Y-axis common unit displayed at top for live and imported series; mixed/blank units hide it.
+- Connection retry interval/backoff/max retries/timeout/auto-reconnect wired into live polling; Ctrl+S saves Options.
+- 1.3.19 pending Units/Options changes included and consolidated into this release.
+- Earlier pending 1.3.13–1.3.18 changes included.
+
+- Options: removed the big Options header (tabs start directly); removed ellipses from buttons; removed the Device Configuration button; reset to defaults now asks for confirmation.
+- Added Units tab: per-variable unit dropdowns, Apply Metric to All, Apply Imperial to All, Clear units, Apply units now; imperial units added to the unit list.
+- Units tab labels translated for Arabic/Urdu.
+
+- No changes yet.
+
 ## 1.3.10 - 2026-12-30
 
 - Header: Options button moved immediately before Settings; standalone About i button removed; Settings now has About & Licence….
@@ -175,6 +190,8 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
+
 
 
 

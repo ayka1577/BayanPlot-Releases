@@ -1,17 +1,17 @@
 {
-  "version": "1.3.11",
-  "tag": "v1.3.11",
-  "publishedUtc": "2026-12-30T14:36:55Z",
-  "notes": "1.3.11: Options typography enlarged for readability and Arabic/Urdu localization with RTL; includes 1.3.10 header reorganization (Options beside Settings, About & Licence in Settings).",
+  "version": "1.3.20",
+  "tag": "v1.3.20",
+  "publishedUtc": "2026-12-30T16:40:48Z",
+  "notes": "1.3.20: Options UX polish, class-based units (Total/Volume/BPM), Y-axis common units for live/imported charts, connection retry wiring, Ctrl+S.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Setup-v1.3.11.exe",
-    "sha256": "FBD9FECF2F317B2C46BDCB3987FB1881BFE28AB019130948E6FD1B3DF364974F",
-    "size": 62296034
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.20/Bayan-Setup-v1.3.20.exe",
+    "sha256": "889C0E2D98AC68C8AED00A157805AAD5299C843836B8688032C85632C7D901B3",
+    "size": 62304204
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.11/Bayan-Portable-v1.3.11.zip",
-    "sha256": "A8142170F3634047F6CDF8660C39F90F35FF2A7B574988E1C6E8940615BC198F",
-    "size": 86040242
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.20/Bayan-Portable-v1.3.20.zip",
+    "sha256": "8590B875EEB7581622D06FB53919BCBCDA9144B6D3C68439BC43D0E6D3C6C395",
+    "size": 86045961
   },
-  "signature": "NNdyu8tQtXVOxaQXNtIrbcSHMfPFIbfp7L2MIiHcYgCZ-fCmGn0R9YqodnoqF3RT8APIlatNtQJpS8vyjih7pg"
+  "signature": "ZsnNQzJMG_JTCmAvFwWjky7HTQvLYKX-3vbs-gRyJxNqV3LN9JdgWM0zHO-xhgNjDV7moiuVaFvY2BlUfPHpcQ"
 }
