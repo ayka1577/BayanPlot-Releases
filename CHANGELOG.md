@@ -9,7 +9,7 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
-## 1.4.01 - 2026-12-30
+## 1.3.07 - 2026-12-30
 
 - Header logo: built-in SPRINT/default logo removed; logo area directly clickable to pick any image (auto width, fixed 38px height), shows '＋ Add logo' when empty.
 - Removed Settings → Confirm mode switch option and all Live/Import confirmation prompts; switching is immediate.
@@ -19,7 +19,7 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
-## 1.4.00 - 2026-12-30
+## 1.3.06 - 2026-12-30
 
 - Settings dropdown reorganized as app-level settings: Check for updates on startup (moved out of Options), Check for updates now, Release notes / GitHub releases, Licence & Activation shortcut.
 - Options window remains operational: chart, recording, templates and devices.
@@ -151,6 +151,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
