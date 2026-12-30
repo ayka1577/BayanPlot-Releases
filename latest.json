@@ -1,17 +1,17 @@
 {
-  "version": "1.4.00",
-  "tag": "v1.4.00",
-  "publishedUtc": "2026-12-30T08:46:19Z",
-  "notes": "1.4.00: Settings dropdown reorganized - Check for updates on startup, Check for updates now, Release notes/GitHub releases, Licence & Activation shortcut. Options stays operational (chart, recording, templates). CI green, export layout regression tests, resumable publish.",
+  "version": "1.4.01",
+  "tag": "v1.4.01",
+  "publishedUtc": "2026-12-30T11:30:35Z",
+  "notes": "1.4.01: logo is directly clickable to choose custom image (no default logo/menu buttons); Confirm mode switch option and prompts removed - Live/Import switching is immediate.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.4.00/Bayan-Setup-v1.4.00.exe",
-    "sha256": "28FC829467B48F0ABE1E1C3BD33F50A22F15E33C8A4758E0ACA96C599119C029",
-    "size": 62291379
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.4.01/Bayan-Setup-v1.4.01.exe",
+    "sha256": "A34187829DA950B99FCEEED1B41D8FAAA158DD9B6026EEAE8BEC8788B0023220",
+    "size": 62298871
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.4.00/Bayan-Portable-v1.4.00.zip",
-    "sha256": "2CD78B21B39911DC5AC0C123862EA60EAA85408BE93341D5BD64351AEA94D2CE",
-    "size": 86035408
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.4.01/Bayan-Portable-v1.4.01.zip",
+    "sha256": "D5360E8657E942869A84674EC1D1E3B14EAFAD93A88AE4400B491BBC7709F265",
+    "size": 86033756
   },
-  "signature": "UM2paOjf5i2MrWFN9pwDek3YASg9sd60pgEcodyDR8L36WCrjDPWRzHIj9-81F_3WSGt4KJZWl-1wx-kE0hDSA"
+  "signature": "33HRUaOEWzmUEsIE9_pC7Rjre-ZdEmoryY-Tj7YozV_d1jMBXPqhLh-zO_Ka3yV0QydhDGyTjGXUJl4IUROR3w"
 }
