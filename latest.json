@@ -1,17 +1,17 @@
 {
-  "version": "1.3.21",
-  "tag": "v1.3.21",
-  "publishedUtc": "2026-12-30T18:09:57Z",
-  "notes": "1.3.21: BayanLive live support sharing (developer-only Connected units window) and backend migration; previous Options/Units/Y-axis improvements.",
+  "version": "1.3.22",
+  "tag": "v1.3.22",
+  "publishedUtc": "2026-12-30T20:26:49Z",
+  "notes": "1.3.22: Connected units header controls and remote unit tab; BayanReports crash/event/feedback backend + feedback prompt/form.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.21/Bayan-Setup-v1.3.21.exe",
-    "sha256": "F1727B784D555FF7E3FDABFC3DAFA8755A4B9E7ED940934F5D5CAE6067289509",
-    "size": 62311060
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.22/Bayan-Setup-v1.3.22.exe",
+    "sha256": "FF281260322D814C909358B163C43652A76CE7531DF37A5A15ABC5446A566A6F",
+    "size": 62330253
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.21/Bayan-Portable-v1.3.21.zip",
-    "sha256": "9D5D0BD91D94FAA96F5BBBEF40EDAF3C80826832225D6048D49EBC51B7C6582F",
-    "size": 86059763
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.22/Bayan-Portable-v1.3.22.zip",
+    "sha256": "7F36F6D31F3F13D6CC6E5491B2FC5DB16FDBCA5AAD1C8E68E6176DC6F1097157",
+    "size": 86072649
   },
-  "signature": "jOZbknqMO_kKM_KRKoGIHnWQRkL_Aa1fX_PEl5BmRD8kCrY_2tRmS4WkWf9BUqn08Tu5JpC1nKmMSQbiZ6CbaQ"
+  "signature": "0fkyGUeVDU36JVFS1KgFZbOgLl5wx2bKNq-J4mu1L9fwWlJpSExGtAboGZf-7ZEVWozM8CxkMGFw_ZvCdFBOOw"
 }
