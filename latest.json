@@ -1,17 +1,17 @@
 {
-  "version": "1.3.07",
-  "tag": "v1.3.07",
-  "publishedUtc": "2026-12-30T11:47:12Z",
-  "notes": "Bayan Plot 1.3.07 — corrected sequential release numbering. Includes Settings dropdown reorganization, clickable custom logo (no default logo), removed Confirm mode switch prompts, CI green, export layout tests.",
+  "version": "1.3.08",
+  "tag": "v1.3.08",
+  "publishedUtc": "2026-12-30T13:22:33Z",
+  "notes": "1.3.08: Options redesigned into 3 vertical tabs (Chart / Recording & Reports / Devices & Connection) with connection, retry, link-loss, template and folder improvements.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.07/Bayan-Setup-v1.3.07.exe",
-    "sha256": "C05C307D52EB6BF25B34702F433F1A1E547611694C624F956F106B3A490A93C6",
-    "size": 62301158
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.08/Bayan-Setup-v1.3.08.exe",
+    "sha256": "1B2D15A8AF3F69EE05D112ADF6C36EAE0E88BAD5044DCA6C0E981B7BBA4AABBE",
+    "size": 62299045
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.07/Bayan-Portable-v1.3.07.zip",
-    "sha256": "0588406C75E485C8473FFC3517CD266152A446482BD20F2468DFA9C8FC7FCB19",
-    "size": 86033785
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.08/Bayan-Portable-v1.3.08.zip",
+    "sha256": "D8C1ADACD1793A0D809B70266DC03403867B36120A3E28E413C7A7270609F031",
+    "size": 86036876
   },
-  "signature": "DMuxmDs5DTzCQxwyDDOvTYQpa-IDJR6RJ3JibZRAiuCR_6BKo9NFZ22H8dAC4Eoxn4bZ0BBtXheFPxrF6IXUIQ"
+  "signature": "1cO6tAZpcxS4ifrbB0z-QO820Z5Z8SliYGQHa1lMrVu_sfqGe_2UKnbTIvD1ar-m3kmh6ztgp9Knc57UjGRGLA"
 }

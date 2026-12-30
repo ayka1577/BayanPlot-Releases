@@ -9,6 +9,22 @@ Every published release gets an immutable git tag.
 
 - No changes yet.
 
+## 1.3.08 - 2026-12-30
+
+- Options window redesigned into 3 vertical tabs: Chart | Recording & Reports | Devices & Connection.
+- Chart tab merges plot behaviour + labels/text with existing controls.
+- Recording & Reports tab merges session record and report templates (Change / Open / Reset default, missing status).
+- Recording: Open job folder; confirm-before-retention-delete setting (stored).
+- Devices & Connection tab: Open Variable Table button, record import/export, Auto-reconnect, Retry interval, Retry strategy, Max retries, Connect timeout, Mark link lost after missed polls, Show link-lost popup, Log connection events.
+- Link-lost popup setting and missed-poll threshold are wired into live polling; remaining connection defaults stored for polling layer.
+- Footer Restore defaults resets all tabs before Save.
+- Removed leftover startup update checkbox from Options (it is only in Settings dropdown).
+
+- Options: added Open job folder, template Change/Open/Reset default buttons, missing-template status, and Restore defaults (loaded into form until Save).
+- Options template buttons renamed Change/Open/Reset default; path status shows '(missing)' if needed.
+
+- No changes yet.
+
 ## 1.3.07 - 2026-12-30
 
 - Header logo: built-in SPRINT/default logo removed; logo area directly clickable to pick any image (auto width, fixed 38px height), shows '＋ Add logo' when empty.
@@ -151,6 +167,7 @@ Every published release gets an immutable git tag.
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
