@@ -1,17 +1,17 @@
 {
-  "version": "1.3.25",
-  "tag": "v1.3.25",
-  "publishedUtc": "2026-12-31T11:38:00Z",
-  "notes": "1.3.25: v8 licensing activation UI, Machine Identity v2 display, online request/request file/refresh, generator v8 approval.",
+  "version": "1.3.26",
+  "tag": "v1.3.26",
+  "publishedUtc": "2026-12-31T12:25:35Z",
+  "notes": "1.3.26: v8 activation end-to-end; v7 retired; pending request fix.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.25/Bayan-Setup-v1.3.25.exe",
-    "sha256": "F87C511F7E3EAAFBA5B48B40428B6E04DEFCD445349F62AF78C69357D610C6AE",
-    "size": 62327416
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.26/Bayan-Setup-v1.3.26.exe",
+    "sha256": "2BEA7A882FC28ECE6D936E42ECFF602C1DA16343C15AC822C41ED9FE71C3B7D6",
+    "size": 62340457
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.25/Bayan-Portable-v1.3.25.zip",
-    "sha256": "C04028246CB8E6C435A8ACFE9B6A2B250374B73D8160975F52F0A07B2987D2C9",
-    "size": 86084825
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.26/Bayan-Portable-v1.3.26.zip",
+    "sha256": "413A864A1DD97203C37CA5D1E63DDFC0DA58423787AF67A26A6EB2284CF544EE",
+    "size": 86084759
   },
-  "signature": "HX6hFDMsVda5HpbSCUJLt33V660jw8Pax41hAA0NXkO87zVWWtZKKBdSqKEe_ny1ig2xk5mz4TD3OFiTnv0EGg"
+  "signature": "5wVNO5rd_hDAPklWPvdfWiX-ou71Cjn3mE5xVTRsljgiRcvmO7R94Hnwae46sJHMBxiZMaG92wLTMKVJMtqDDw"
 }

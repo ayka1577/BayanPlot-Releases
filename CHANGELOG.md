@@ -2,6 +2,13 @@
 
 - No changes yet.
 
+## 1.3.26 - 2026-12-31
+
+- Fixed online activation pending code/token being overwritten by config load; end-to-end v8 request → generator approval → fetch → local save → validation verified.
+- v7 removed from active unlock path; only signed v8 with Machine Identity v2 unlocks.
+
+- No changes yet.
+
 ## 1.3.25 - 2026-12-31
 
 - Licensing: About activation UI for v8 online request, request file export and refresh; v8 licence import; Machine Identity v2 display; v8 active check with v7 fallback during cutover.
@@ -219,6 +226,7 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
