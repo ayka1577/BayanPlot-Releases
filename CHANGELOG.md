@@ -2,6 +2,12 @@
 
 - No changes yet.
 
+## 1.3.27 - 2026-12-31
+
+- About shows rejected activation status/reason; licence period explicit in generator; licence list/revoke/extend and client edit/deactivate; offline .bayanreq import; generator request auto-refresh.
+
+- No changes yet.
+
 ## 1.3.26 - 2026-12-31
 
 - Fixed online activation pending code/token being overwritten by config load; end-to-end v8 request → generator approval → fetch → local save → validation verified.
@@ -226,6 +232,7 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
