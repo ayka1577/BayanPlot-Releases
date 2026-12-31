@@ -1,17 +1,17 @@
 {
-  "version": "1.3.24",
-  "tag": "v1.3.24",
-  "publishedUtc": "2026-12-31T05:25:19Z",
-  "notes": "1.3.24: watching glow around remote unit view; About shows watched unit and streaming state.",
+  "version": "1.3.25",
+  "tag": "v1.3.25",
+  "publishedUtc": "2026-12-31T11:38:00Z",
+  "notes": "1.3.25: v8 licensing activation UI, Machine Identity v2 display, online request/request file/refresh, generator v8 approval.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.24/Bayan-Setup-v1.3.24.exe",
-    "sha256": "86DEB618A7EF389A9126FC56CE92040A6A930F4B7CE35FEB120E14AA5B4158B5",
-    "size": 62317545
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.25/Bayan-Setup-v1.3.25.exe",
+    "sha256": "F87C511F7E3EAAFBA5B48B40428B6E04DEFCD445349F62AF78C69357D610C6AE",
+    "size": 62327416
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.24/Bayan-Portable-v1.3.24.zip",
-    "sha256": "47D0AB84F9A658EB5AE07AEBC9DAC530DF8D14C4DC5DF86ECFCE41BABEB1A3F2",
-    "size": 86073371
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.25/Bayan-Portable-v1.3.25.zip",
+    "sha256": "C04028246CB8E6C435A8ACFE9B6A2B250374B73D8160975F52F0A07B2987D2C9",
+    "size": 86084825
   },
-  "signature": "-2whCeQRxDnVS_V7ODnA-XmsrNn6n-42m2SDlk6ka5-OBTh1WWHeORXGrNDH_qJTyYAl4qTCzymOp1qx0_YhKg"
+  "signature": "HX6hFDMsVda5HpbSCUJLt33V660jw8Pax41hAA0NXkO87zVWWtZKKBdSqKEe_ny1ig2xk5mz4TD3OFiTnv0EGg"
 }

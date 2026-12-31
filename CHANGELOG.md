@@ -2,6 +2,13 @@
 
 - No changes yet.
 
+## 1.3.25 - 2026-12-31
+
+- Licensing: About activation UI for v8 online request, request file export and refresh; v8 licence import; Machine Identity v2 display; v8 active check with v7 fallback during cutover.
+- Generator: Server window lists activation requests/clients and can approve + sign v8.
+
+- No changes yet.
+
 ## 1.3.24 - 2026-12-31
 
 - Remote unit view now has a glowing cyan border to remind the user they are watching another unit.
@@ -212,6 +219,7 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
