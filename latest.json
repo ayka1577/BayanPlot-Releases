@@ -1,17 +1,17 @@
 {
-  "version": "1.3.22",
-  "tag": "v1.3.22",
-  "publishedUtc": "2026-12-30T20:26:49Z",
-  "notes": "1.3.22: Connected units header controls and remote unit tab; BayanReports crash/event/feedback backend + feedback prompt/form.",
+  "version": "1.3.23",
+  "tag": "v1.3.23",
+  "publishedUtc": "2026-12-31T04:35:04Z",
+  "notes": "1.3.23: renew remote target every 20s so streaming does not stop at the 90-second target expiry.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.22/Bayan-Setup-v1.3.22.exe",
-    "sha256": "FF281260322D814C909358B163C43652A76CE7531DF37A5A15ABC5446A566A6F",
-    "size": 62330253
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.23/Bayan-Setup-v1.3.23.exe",
+    "sha256": "B5B205E91A81FD67BB95076822E9E2A0103A737BC59B2FA4BA22DC35EBB09284",
+    "size": 62340742
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.22/Bayan-Portable-v1.3.22.zip",
-    "sha256": "7F36F6D31F3F13D6CC6E5491B2FC5DB16FDBCA5AAD1C8E68E6176DC6F1097157",
-    "size": 86072649
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.23/Bayan-Portable-v1.3.23.zip",
+    "sha256": "C8F6A7607DDF0C95B7355797FBCFB15F849D9C0297675ECCCAFF4017F16EB456",
+    "size": 86072884
   },
-  "signature": "0fkyGUeVDU36JVFS1KgFZbOgLl5wx2bKNq-J4mu1L9fwWlJpSExGtAboGZf-7ZEVWozM8CxkMGFw_ZvCdFBOOw"
+  "signature": "-jj7gu69mZ3LeLbQ9VVaAqLgP1kxDdZ-OXvLfQRhEqG8YovcdpoN5pUxbaOwLX-yaRoKioNqIp11BHW9Fp5yvw"
 }

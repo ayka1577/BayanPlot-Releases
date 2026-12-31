@@ -2,6 +2,12 @@
 
 - No changes yet.
 
+## 1.3.23 - 2026-12-31
+
+- Remote stream target now renews every 20 seconds while Start is active, preventing the 90-second expiry from stopping telemetry.
+
+- No changes yet.
+
 ## 1.3.21 - 2026-12-30
 
 - Supabase BayanLive backend connected: anonymous install identity, heartbeat connected units, target polling, 1-second telemetry publisher.
@@ -199,6 +205,7 @@
 - Signed `.bayanlic` ECDSA licensing, compact 12-char hardware ID, About drag-and-drop licence import.
 - Monotonic clock handling and stricter verified licence loading.
 - Portable build and packaging with SHA-256; vendor-only encrypted signing key handling.
+
 
 
 
