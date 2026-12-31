@@ -1,17 +1,17 @@
 {
-  "version": "1.3.23",
-  "tag": "v1.3.23",
-  "publishedUtc": "2026-12-31T04:35:04Z",
-  "notes": "1.3.23: renew remote target every 20s so streaming does not stop at the 90-second target expiry.",
+  "version": "1.3.24",
+  "tag": "v1.3.24",
+  "publishedUtc": "2026-12-31T05:25:19Z",
+  "notes": "1.3.24: watching glow around remote unit view; About shows watched unit and streaming state.",
   "setup": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.23/Bayan-Setup-v1.3.23.exe",
-    "sha256": "B5B205E91A81FD67BB95076822E9E2A0103A737BC59B2FA4BA22DC35EBB09284",
-    "size": 62340742
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.24/Bayan-Setup-v1.3.24.exe",
+    "sha256": "86DEB618A7EF389A9126FC56CE92040A6A930F4B7CE35FEB120E14AA5B4158B5",
+    "size": 62317545
   },
   "portable": {
-    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.23/Bayan-Portable-v1.3.23.zip",
-    "sha256": "C8F6A7607DDF0C95B7355797FBCFB15F849D9C0297675ECCCAFF4017F16EB456",
-    "size": 86072884
+    "url": "https://github.com/ayka1577/BayanPlot-Releases/releases/download/v1.3.24/Bayan-Portable-v1.3.24.zip",
+    "sha256": "47D0AB84F9A658EB5AE07AEBC9DAC530DF8D14C4DC5DF86ECFCE41BABEB1A3F2",
+    "size": 86073371
   },
-  "signature": "-jj7gu69mZ3LeLbQ9VVaAqLgP1kxDdZ-OXvLfQRhEqG8YovcdpoN5pUxbaOwLX-yaRoKioNqIp11BHW9Fp5yvw"
+  "signature": "-2whCeQRxDnVS_V7ODnA-XmsrNn6n-42m2SDlk6ka5-OBTh1WWHeORXGrNDH_qJTyYAl4qTCzymOp1qx0_YhKg"
 }
